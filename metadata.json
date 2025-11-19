@@ -1,0 +1,5 @@
+{
+  "name": "Nexus AI Studio",
+  "description": "A sleek, modern dashboard for image and video generation. Designed to feel like a premium local studio, powered by the latest Gemini models for instant high-quality results.",
+  "requestFramePermissions": []
+}
